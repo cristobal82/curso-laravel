@@ -1,0 +1,21 @@
+# Ignorar datos de MySQL (no versionar bases)
+mysql-data/
+
+# Ignorar cosas pesadas dentro de Laravel
+app/vendor/
+app/node_modules/
+app/public/storage/
+app/storage/debugbar/
+
+# Archivos sensibles de Laravel
+app/.env
+app/.env.local
+app/.env.*.backup
+
+# Archivos temporales / sistema
+.DS_Store
+Thumbs.db
+
+# Config de IDEs
+.vscode/
+.idea/
